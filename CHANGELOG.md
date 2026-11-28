@@ -4,6 +4,10 @@ Este documento recoge los cambios importantes de Squeezo, de la versión más re
 
 El formato sigue la convención de [Keep a Changelog](https://keepachangelog.com/es/) y el versionado es [semántico](https://semver.org/lang/es/). El primer número marca los cambios mayores, el segundo las funciones nuevas y el tercero las correcciones.
 
+## 1.0.23 (2026-11-28)
+
+- **Texto de la portada.** El subtítulo deja de presentar las carpetas y los archivos .zip como lo que se comprime y aclara que son contenedores de imágenes: «Comprime fotografías sin perder calidad ni modificar las dimensiones. Admite carpetas y archivos .zip con imágenes.»
+
 ## 1.0.22 (2026-11-27)
 
 - **Contador al día.** La cifra de imágenes comprimidas de la página Nosotros se vuelve a consultar cada 30 segundos y al regresar a la pestaña, de modo que se actualiza sin recargar. Con la pestaña oculta no se hacen consultas.
